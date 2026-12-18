@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Volt · Prix Day-Ahead</title>
+  <link rel="stylesheet" href="/style.css" />
+  <header>
+    <div>
+      <strong><b>ϟ</b> Volt</strong><span>Marchés européens</span
+      ><button id="mode">Mode démo</button>
+    </div>
+  </header>
+  <main>
+    <section>
+      <div>
+        <small>ÉLECTRICITÉ / SPOT</small>
+        <h1>Prix Day-Ahead</h1>
+      </div>
+      <nav>
+        <button id="prev" aria-label="Jour précédent">‹</button
+        ><input
+          id="date"
+          type="date"
+          aria-label="Date de livraison"
+          min="2000-01-01"
+          max="2099-12-31"
+        /><button id="next" aria-label="Jour suivant">›</button
+        ><button id="today">Aujourd’hui</button>
+      </nav>
+    </section>
+    <div id="markets"></div>
+    <p id="status" role="status"></p>
+    <article>
+      <section>
+        <h2>Profil journalier</h2>
+        <span>€/MWh · Heure de Paris</span>
+      </section>
+      <div id="summary"></div>
+      <canvas
+        tabindex="0"
+        aria-label="Prix par quart d’heure. Utilisez les flèches gauche et droite pour lire les valeurs."
+      ></canvas>
+      <output></output>
+    </article>
+    <article>
+      <section>
+        <h2>Historique des moyennes</h2>
+        <span>7 jours · €/MWh</span>
+      </section>
+      <div class="scroll"><table></table></div>
+    </article>
+    <footer>
+      Source hors démo ·
+      <a href="https://api.energy-charts.info/"
+        >Energy-Charts / Fraunhofer ISE</a
+      >
+      · <span id="license"></span> · Allemagne incluant le Luxembourg
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</html>
