@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
-import handler from "./api/prices.js";
+import handler from "../api/prices.js";
 const files = {
   "/": "index.html",
   "/style.css": "style.css",

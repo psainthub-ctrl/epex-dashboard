@@ -6,8 +6,9 @@
     "node": "24.x"
   },
   "scripts": {
-    "dev": "node --use-env-proxy server.js",
+    "dev": "node --use-env-proxy scripts/dev.js",
     "test": "node --test",
-    "live": "node --use-env-proxy live.js"
+    "live": "node --use-env-proxy live.js",
+    "check:build": "node scripts/check-build.js"
   }
 }
